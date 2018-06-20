@@ -35,8 +35,8 @@ dependencies
 Pour définir un test sur une Activité avec Espresso il est tout d’abord nécessaire de créer une classe de test dans l’arborescence du dossier AndroidTest :
 
 _MainActivityTest.kt_
-@LargeTest
 ```
+@LargeTest
 class MainActivityTest
 {
    //...
