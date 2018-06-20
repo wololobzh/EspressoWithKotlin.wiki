@@ -8,3 +8,10 @@ Cette API est appréciée pour sa fiabilité et sa facilité d’utilisation.
 Les objectifs de ce chapitre sont les suivants :
 * Savoir mettre en place Espresso.
 * Découvrir le fonctionnement de ce type de test.
+
+#Procédure de mise en place
+
+Pour mettre en place Espresso dans un projet il est nécessaire de suivre les étapes suivantes :
+* Définir les dépendances nécessaires
+* Définir les tests
+
