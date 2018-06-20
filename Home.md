@@ -56,7 +56,8 @@ class MainActivityTest
 ```
 ## Définir un cas de test
 Un cas de test est un scénario décrivant l'action d'un utilisateur avec l'application.
-Une classe de test doit contenir plusieurs cas de test afin de couvrir le maximum de scénarii possibles.
+Une classe de test doit contenir plusieurs cas de test afin de couvrir le maximum de scénarios possibles.
+_MainActivityTest.kt_
 ```
 @LargeTest
 class MainActivityTest
@@ -72,6 +73,8 @@ class MainActivityTest
         onView(withId(R.id.tv_affichage)).check(matches(withText("Bonjour")))
     }
 ```
+## Les principales fonctions pour définir un scénario
+Voici la liste des principales fonction permettant de définir les scénarios de test : 
 
 
 
