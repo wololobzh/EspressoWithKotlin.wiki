@@ -15,7 +15,7 @@ Pour mettre en place Espresso dans un projet il est nécessaire de suivre les é
 * Définir les dépendances nécessaires
 * Définir les tests
 
-# Dépendance
+# Dépendances
 
 Voici les dépendances nécessaires pour l'utilisation d'Espresso :  
 
@@ -29,6 +29,8 @@ dependencies
     ...
 }
 ```
+
+Définir les tests
 
 
 
