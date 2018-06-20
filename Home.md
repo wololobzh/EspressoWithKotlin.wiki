@@ -32,6 +32,7 @@ dependencies
 
 # Définir un test
 
+## Définir une classe de test
 Pour définir un test sur une Activité avec Espresso il est tout d’abord nécessaire de créer une classe de test dans l’arborescence du dossier AndroidTest :
 
 _MainActivityTest.kt_
@@ -40,6 +41,16 @@ _MainActivityTest.kt_
 class MainActivityTest
 {
    //...
+}
+```
+
+## Définir l'activité à tester dans la classe de test
+Il est nécessaire de définir une JUnit Rule dans la classe de test pour définir l'activité à tester. 
+```
+@LargeTest
+class MainActivityTest
+{
+   @Rule @JvmField val activity = ActivityTestRule<MainActivity>(MainActivity::class.java)
 }
 ```
 
