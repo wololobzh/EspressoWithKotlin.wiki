@@ -47,6 +47,7 @@ class MainActivityTest
 ## Définir l'activité à tester dans la classe de test
 Il est nécessaire de définir une JUnit Rule dans la classe de test pour définir l'activité à tester. 
 ```
+_MainActivityTest.kt_
 @LargeTest
 class MainActivityTest
 {
