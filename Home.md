@@ -73,8 +73,9 @@ class MainActivityTest
         onView(withId(R.id.tv_affichage)).check(matches(withText("Bonjour")))
     }
 ```
-## Les principales fonctions pour définir un scénario
+# Les principales fonctions pour définir un scénario
 Voici la liste des principales fonction permettant de définir les scénarios de test : 
+
 
 
 
