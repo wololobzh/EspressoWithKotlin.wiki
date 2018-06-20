@@ -36,12 +36,12 @@ Pour définir un test sur une Activité avec Espresso il est tout d’abord néc
 
 _MainActivityTest.kt_
 @LargeTest
-'''
+```
 class MainActivityTest
 {
    //...
 }
-'''
+```
 
 
 
