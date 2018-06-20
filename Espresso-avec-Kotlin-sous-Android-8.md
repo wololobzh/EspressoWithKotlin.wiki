@@ -8,5 +8,5 @@ Espresso est l’API de base pour tester les interfaces utilisateurs, les dépen
 Cette API est appréciée pour sa fiabilité et sa facilité d’utilisation.
 
 Les objectifs de ce chapitre sont les suivants :
-•	Savoir mettre en place Espresso.
-•	Découvrir le fonctionnement de ce type de test.
+* Savoir mettre en place Espresso.
+* Découvrir le fonctionnement de ce type de test.
