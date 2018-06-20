@@ -1,1 +1,12 @@
-Welcome to the EspressoWithKotlin wiki!
+# Présentation
+
+***
+
+Espresso est une API permettant de tester l’interface d’une application. Il est possible de simuler des actions utilisateur sur l’interface d’une application et ensuite de tester si le résultat d’une action est bien celui attendu en vérifiant l’état et la valeur d’affichage des différents éléments de l’interface graphique.
+
+Espresso est l’API de base pour tester les interfaces utilisateurs, les dépendances vers l’API Espresso sont déjà présente dans Gradle au moment de la création de nouveau projet sous Android Studio.
+Cette API est appréciée pour sa fiabilité et sa facilité d’utilisation.
+
+Les objectifs de ce chapitre sont les suivants :
+* Savoir mettre en place Espresso.
+* Découvrir le fonctionnement de ce type de test.
